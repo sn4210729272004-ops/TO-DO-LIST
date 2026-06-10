@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>تطبيق المهام</title>
+    <link rel="stylesheet" href="TO DO LIST.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <p>Stay organized and productive</p>
+
+        <div class="input-section">
+            <input type="text" id="todoInput" placeholder="What needs to be done?">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button id="clearCompleted">Clear Completed</button>
+        </div>
+
+        <ul id="todoList"></ul>
+        <div id="taskCount">0 tasks remaining</div>
+    </div>
+
+    <script src="TO DO LIST.js"></script>
+</body>
+
+</html>
